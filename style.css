@@ -1,0 +1,33 @@
+a{
+    text-decoration: none;
+}
+button{
+    background-color: rgba(67, 140, 196, 0.961);
+    color: white;
+    padding: 10px 20px;
+    border: dotted;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+.block-box{
+    display: block;
+    width: 200px;
+    height: 100px;
+    background-color: lightgray;
+    margin: 10px;
+}
+.inline-box{
+    display: inline-block;
+    width: 200px;
+    height: 100px;
+    background-color: lightblue;
+    margin: 10px;
+}
+.hybrid-box{
+    display: inline-block;
+    width: 200px;
+    height: 100px;
+    background-color: lightgreen;
+    margin: 10px;
+}
